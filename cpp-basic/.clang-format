@@ -16,6 +16,7 @@ BinPackLongBracedList: false
 BinPackParameters: false
 BreakAdjacentStringLiterals: true
 BreakAfterAttributes: Always
+BreakAfterReturnType: Automatic
 BreakBeforeBraces: Attach
 BreakBeforeTemplateCloser: true
 BreakBeforeTernaryOperators: true
@@ -36,6 +37,7 @@ InsertNewlineAtEOF: true
 LambdaBodyIndentation: Signature
 NamespaceIndentation: Inner
 PackConstructorInitializers: CurrentLine
+PenaltyReturnTypeOnItsOwnLine: 1000
 ReflowComments: IndentOnly
 RemoveEmptyLinesInUnwrappedLines: true
 SpaceAfterCStyleCast: true
